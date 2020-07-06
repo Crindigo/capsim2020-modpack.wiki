@@ -29,7 +29,7 @@ Things to figure out:
 
 **Ambience**
 - Dynamic Surroundings
-- Serene Seasons
+- Serene Seasons (can also use to disable ALL crop growth, require machines or slow af bonsais)
 - BOP (probably disable some biomes, so jungles/deserts aren't impossible to find)
 - GoG Skybox
 - Better Foliage
