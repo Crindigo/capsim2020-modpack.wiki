@@ -31,7 +31,7 @@ Things to figure out:
 - Dynamic Surroundings
 - Serene Seasons
 - BOP (probably disable some biomes, so jungles/deserts aren't impossible to find)
-- Stellar Sky
+- GoG Skybox
 - Better Foliage
 - Smooth Font
 - Animania (?)
@@ -47,9 +47,6 @@ Things to figure out:
 - Immersive engineering
 - Immersive petro
 - Industrial foregoing
-- Gregtech CE (probably modified a lot, with many things purchasable with currency)
-- CEU 
-- Shadows of greg
 - Open computers
 - Bonsai trees (slow down a lot, and modify recipe of hopping bonsai to include axe/gears)
 - Nuclearcraft (radiation enabled)
@@ -61,3 +58,4 @@ Things to figure out:
 - Thermal Expansion (magic-ish things removed, keep it more realistic)
 - AE2
 - Mekanism (laser & heat crafting with MM)
+- Rockhounding Chemistry (make late game materials, maybe some mob drops)
